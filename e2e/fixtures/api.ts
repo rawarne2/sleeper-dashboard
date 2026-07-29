@@ -1,9 +1,17 @@
+import { readFileSync } from 'node:fs';
 import { test as base, expect } from '@playwright/test';
 import type { ApiOptions } from '../../playwright.config';
-import bundle from './data/dashboard_league.json';
-import playersAll from './data/players_all.json';
-import providers from './data/providers.json';
-import analyze from './data/analyze_echo.json';
+
+// Load the captured fixtures at runtime. Static JSON imports would require ESM
+// import attributes (`with { type: 'json' }`) under this `"type": "module"`
+// package on Node 20+, so read + parse instead to stay transform-agnostic.
+const loadJson = (name: string) =>
+  JSON.parse(readFileSync(new URL(`./data/${name}`, import.meta.url), 'utf8'));
+
+const bundle = loadJson('dashboard_league.json');
+const playersAll = loadJson('players_all.json');
+const providers = loadJson('providers.json');
+const analyze = loadJson('analyze_echo.json');
 
 export const test = base.extend<ApiOptions>({
   mockApi: [true, { option: true }],
