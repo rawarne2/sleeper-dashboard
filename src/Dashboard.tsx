@@ -3,6 +3,8 @@ import { InformationCircleIcon } from '@heroicons/react/24/outline';
 import { useLeague } from './useLeague';
 import { LeaguePickerCard } from './components/LeaguePickerCard';
 import { LegendModal } from './components/LegendModal';
+import { TermsModal } from './components/TermsModal';
+import { AppFooter } from './components/AppFooter';
 import { TradeAnalyzerPage } from './pages/TradeAnalyzerPage';
 import AllPlayersPage from './pages/AllPlayersPage';
 import LeagueStandingsPage from './pages/LeagueStandingsPage';
@@ -37,6 +39,7 @@ const Dashboard: React.FC = () => {
   } = useLeague();
 
   const [legendOpen, setLegendOpen] = useState(false);
+  const [termsOpen, setTermsOpen] = useState(false);
   const [leaguePickerOpen, setLeaguePickerOpen] = useState(false);
   const [activeTab, setActiveTab] = useState<DashboardTab>(() =>
     typeof window === 'undefined'
@@ -190,6 +193,7 @@ const Dashboard: React.FC = () => {
   return (
     <div className='bg-surface-base text-white min-h-screen flex flex-col w-full'>
       {legendOpen && <LegendModal onClose={() => setLegendOpen(false)} />}
+      {termsOpen && <TermsModal onClose={() => setTermsOpen(false)} />}
 
       {leaguePickerOpen ? (
         <div
@@ -298,12 +302,11 @@ const Dashboard: React.FC = () => {
         )}
       </div>
 
-      <div className='py-3 px-2 mt-auto bg-surface-raised/70 text-center'>
-        <div className='text-sm text-gray-400'>
-          Sleeper Dynasty League Dashboard
-          {league?.name ? ` · ${league.name}` : ''} · ID: {selectedLeagueId}
-        </div>
-      </div>
+      <AppFooter
+        leagueName={league?.name}
+        leagueId={selectedLeagueId}
+        onOpenTerms={() => setTermsOpen(true)}
+      />
     </div>
   );
 };

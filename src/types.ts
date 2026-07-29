@@ -236,8 +236,35 @@ export interface SourceValue {
 
 export interface ValuesBlock {
   consensus?: number | null;
-  sources?: Partial<Record<'ktc' | 'fantasycalc', SourceValue>>;
-  projection?: { proj_ros?: number | null; proj_week?: number | null };
+  sources?: Partial<Record<'ktc' | 'fantasycalc' | 'tank01', SourceValue>>;
+  projection?: {
+    proj_ros?: number | null;
+    proj_week?: number | null;
+    /** Tank01 weekly fantasy-point projection (RapidAPI). */
+    tank_proj_week?: number | null;
+  };
+}
+
+/** One news headline for a player (from Tank01 via `services/news.py`). */
+export interface NewsItem {
+  source: string;
+  headline: string;
+  url: string;
+  image_url?: string | null;
+  /** RFC 3339 instant. */
+  published_at: string;
+}
+
+/** Latest official injury report (nflverse) from `services/injuries.py`. */
+export interface InjuryReport {
+  source: string;
+  season: string;
+  week: number;
+  report_status?: string | null;
+  report_primary_injury?: string | null;
+  report_secondary_injury?: string | null;
+  practice_status?: string | null;
+  practice_primary_injury?: string | null;
 }
 
 // ============================================================================
@@ -319,6 +346,10 @@ export interface Player {
     usage?: UsageBlock | null;
     /** Latest research-week ownership snapshot from `_attach_research_latest`. */
     research_latest?: ResearchLatest | null;
+    /** Recent player news headlines (Tank01), newest first. */
+    news?: NewsItem[];
+    /** Latest official injury report (nflverse). */
+    injury_report?: InjuryReport | null;
     owned?: number;
     started?: number;
 }
@@ -403,6 +434,18 @@ export interface DashboardLeagueBundle {
     picks_by_roster?: Record<string, DashboardPickRow[]>;
     /** Server-resolved season (query param or DB lookup) for gating season-specific UI. */
     bundleSeason?: string | null;
+    /** Attribution/credits for every external data source (see `services/data_sources.py`). */
+    data_sources?: DataSource[];
+}
+
+/** One external data-source attribution entry for the footer credits. */
+export interface DataSource {
+    key: string;
+    display_name: string;
+    url: string;
+    kind: string;
+    license_note: string;
+    last_synced_at?: string | null;
 }
 
 /** IndexedDB row for `bundle_cache` (offline / stale-while-revalidate). */

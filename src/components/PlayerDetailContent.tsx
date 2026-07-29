@@ -141,12 +141,16 @@ export const PlayerDetailContent = memo(({
 
   const displayName = playerDisplayName(player);
 
+  const officialInjury = player.injury_report ?? null;
+  const newsItems = player.news ?? [];
+
   const hasStatusContent =
     (player.status && player.status !== 'Active') ||
     !!player.injury_status ||
     !!player.injury_notes ||
     !!player.practice_participation ||
-    !!ktcInjury;
+    !!ktcInjury ||
+    !!(officialInjury && (officialInjury.report_status || officialInjury.practice_status));
 
   // Static-profile derivations (roster expand) — bio/draft only, no dynamic data.
   const injury = resolveInjury(player);
@@ -246,6 +250,33 @@ export const PlayerDetailContent = memo(({
             >
               <span className='lbl shrink-0 text-[11px] text-ink-mid'>Injury · {injury.source}</span>
               <span className='min-w-0'>{injury.text}</span>
+            </div>
+          )}
+          {officialInjury?.report_status && (
+            <div className='flex items-baseline gap-2 rounded border border-red-500/20 bg-red-500/5 px-2.5 py-1.5 text-sm text-red-200'>
+              <span className='lbl shrink-0 text-[11px] text-ink-mid'>NFL report</span>
+              <span className='min-w-0'>
+                {officialInjury.report_primary_injury
+                  ? `${officialInjury.report_status} — ${officialInjury.report_primary_injury}`
+                  : officialInjury.report_status}
+                {officialInjury.practice_status ? ` · ${officialInjury.practice_status}` : ''}
+              </span>
+            </div>
+          )}
+          {newsItems.length > 0 && (
+            <div className='flex flex-col gap-1 rounded border border-line bg-white/[0.02] px-2.5 py-1.5'>
+              <span className='lbl text-[11px] text-ink-mid'>News</span>
+              {newsItems.slice(0, 2).map((n, i) => (
+                <a
+                  key={i}
+                  href={n.url}
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  className='truncate text-sm text-primary-light hover:text-primary-main hover:underline'
+                >
+                  {n.headline}
+                </a>
+              ))}
             </div>
           )}
         </div>
@@ -485,6 +516,36 @@ export const PlayerDetailContent = memo(({
               />
             )}
             {ktcInjury && <DetailItem label='KTC injury' value={ktcInjury} tone='warn' />}
+            {officialInjury?.report_status && (
+              <DetailItem
+                label='NFL report'
+                value={
+                  officialInjury.report_primary_injury
+                    ? `${officialInjury.report_status} — ${officialInjury.report_primary_injury}`
+                    : officialInjury.report_status
+                }
+                tone='danger'
+              />
+            )}
+            {officialInjury?.practice_status && (
+              <DetailItem label='NFL practice' value={officialInjury.practice_status} tone='warn' />
+            )}
+          </DetailGroup>
+        )}
+
+        {newsItems.length > 0 && (
+          <DetailGroup title='News'>
+            {newsItems.map((n, i) => (
+              <a
+                key={i}
+                href={n.url}
+                target='_blank'
+                rel='noopener noreferrer'
+                className='text-sm text-primary-light hover:text-primary-main hover:underline'
+              >
+                {n.headline}
+              </a>
+            ))}
           </DetailGroup>
         )}
       </div>

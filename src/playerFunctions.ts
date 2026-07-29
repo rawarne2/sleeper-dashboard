@@ -1,6 +1,8 @@
 import {
+    InjuryReport,
     KTCData,
     KTCValues,
+    NewsItem,
     Player,
     PlayerStats,
     ResearchLatest,
@@ -37,6 +39,8 @@ interface BackendPlayer {
     ktc?: KTCData & { age?: number };
     stats?: PlayerStats;
     research_latest?: ResearchLatest | null;
+    news?: NewsItem[];
+    injury_report?: InjuryReport | null;
 }
 
 export function mapBackendPlayerRow(player: BackendPlayer): Player | null {
@@ -82,6 +86,8 @@ export function mapBackendPlayerRow(player: BackendPlayer): Player | null {
         values: (player as { values?: ValuesBlock }).values ?? null,
         stats: player.stats,
         research_latest: player.research_latest ?? null,
+        news: player.news ?? undefined,
+        injury_report: player.injury_report ?? null,
     };
 }
 
