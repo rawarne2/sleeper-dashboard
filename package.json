@@ -8,7 +8,9 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "test": "vitest --watch"
+    "test": "vitest --watch",
+    "sync:api": "node scripts/sync-openapi.mjs",
+    "generate:api": "openapi-typescript openapi/openapi.json -o src/api/schema.d.ts"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
@@ -34,6 +36,7 @@
     "fake-indexeddb": "^6.2.5",
     "globals": "^17.4.0",
     "happy-dom": "^20.10.6",
+    "openapi-typescript": "^7.13.0",
     "postcss": "^8.5.8",
     "tailwindcss": "^4.2.1",
     "typescript": "~5.9.3",
