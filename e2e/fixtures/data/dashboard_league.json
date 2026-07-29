@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "data": {
+    "rosters": [],
+    "users": [],
+    "players": [],
+    "ownership": {},
+    "researchMeta": { "season": "2026", "league_type": 2 },
+    "picks_by_roster": {},
+    "bundleSeason": "2026",
+    "data_sources": []
+  }
+}

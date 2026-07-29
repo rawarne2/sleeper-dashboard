@@ -10,7 +10,9 @@
     "preview": "vite preview",
     "test": "vitest --watch",
     "sync:api": "node scripts/sync-openapi.mjs",
-    "generate:api": "openapi-typescript openapi/openapi.json -o src/api/schema.d.ts"
+    "generate:api": "openapi-typescript openapi/openapi.json -o src/api/schema.d.ts",
+    "e2e": "playwright test --project=chromium-mocked",
+    "e2e:live": "playwright test --project=chromium-live"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
@@ -25,7 +27,9 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.3",
+    "@playwright/test": "^1.62.0",
     "@testing-library/react": "^16.3.2",
+    "@types/node": "^26.1.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.1.4",

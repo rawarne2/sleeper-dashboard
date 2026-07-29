@@ -33,4 +33,13 @@ export default tseslint.config(
       ],
     },
   },
+  {
+    files: ['e2e/**/*.ts', 'playwright.config.ts', 'scripts/**/*.mjs'],
+    languageOptions: { globals: globals.node },
+    rules: {
+      // Playwright fixtures take a `use` callback by convention; it is not
+      // React's `use()` hook and these files are not React source.
+      'react-hooks/rules-of-hooks': 'off',
+    },
+  },
 )
