@@ -1,3 +1,74 @@
 {
-  "status": "success"
+  "winner": "side_b",
+  "summary_bullets": [
+    "Side A trades veteran QB depth for younger pick capital.",
+    "Side B consolidates roster around proven production."
+  ],
+  "side_a": {
+    "trade_grade": "D+",
+    "pros": [
+      "Adds 2026 1st"
+    ],
+    "cons": [
+      "Loses elite QB tier"
+    ],
+    "value_delta": {
+      "values_in": 12100,
+      "values_out": 13320,
+      "net": -1220,
+      "per_asset": [
+        {
+          "name": "Josh Allen",
+          "value": 9120,
+          "direction": "out"
+        },
+        {
+          "name": "2026 Mid 1st",
+          "value": 4200,
+          "direction": "in"
+        }
+      ]
+    }
+  },
+  "side_b": {
+    "trade_grade": "B+",
+    "pros": [
+      "Adds elite QB"
+    ],
+    "cons": [
+      "Sends top pick"
+    ],
+    "value_delta": {
+      "values_in": 13320,
+      "values_out": 12100,
+      "net": 1220,
+      "per_asset": [
+        {
+          "name": "Josh Allen",
+          "value": 9120,
+          "direction": "in"
+        },
+        {
+          "name": "2026 Mid 1st",
+          "value": 4200,
+          "direction": "out"
+        }
+      ]
+    }
+  },
+  "context_summary": {
+    "side_a_team_needs": [
+      "needs picks for rebuild"
+    ],
+    "side_b_team_needs": [
+      "needs QB1 for contention window"
+    ]
+  },
+  "analysis_id": "31790dc061934786a7e6a1fed63927a6",
+  "provider_used": "echo",
+  "model_used": "echo",
+  "elapsed_ms": 126,
+  "prompt_tokens_estimated": 5658,
+  "system_chars": 11811,
+  "user_chars": 10823
 }

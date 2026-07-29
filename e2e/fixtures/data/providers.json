@@ -1,3 +1,47 @@
 {
-  "providers": []
+  "default_provider": "ollama",
+  "allows_client_provider_model_choice": true,
+  "providers": [
+    {
+      "name": "anthropic",
+      "default_model": "claude-sonnet-4-6",
+      "models": [
+        "claude-sonnet-4-6",
+        "claude-haiku-4-5"
+      ],
+      "available": true,
+      "detail": "ANTHROPIC_API_KEY present"
+    },
+    {
+      "name": "echo",
+      "default_model": "echo",
+      "models": [
+        "echo"
+      ],
+      "available": true,
+      "detail": "echo provider (test-only)"
+    },
+    {
+      "name": "gemini",
+      "default_model": "gemini-2.5-flash",
+      "models": [
+        "gemini-2.5-flash",
+        "gemini-2.0-flash"
+      ],
+      "available": true,
+      "detail": "GEMINI_API_KEY present"
+    },
+    {
+      "name": "ollama",
+      "default_model": "qwen2.5:14b-instruct-q4_K_M",
+      "models": [],
+      "available": false,
+      "detail": "ConnectionError: Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
+    }
+  ],
+  "rate_limit": {
+    "per_hour": 20,
+    "key": "ip"
+  },
+  "enabled": true
 }

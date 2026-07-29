@@ -1,10 +1,4536 @@
 {
   "status": "success",
-  "timestamp": "2026-01-01T00:00:00Z",
+  "timestamp": "2026-07-29T20:13:52.948374Z",
   "league_format": "superflex",
   "is_redraft": false,
   "tep_level": "tep",
-  "count": 0,
-  "players": [],
-  "data_sources": []
+  "count": 50,
+  "players": [
+    {
+      "id": 8,
+      "playerName": "Parker Washington",
+      "position": "WR",
+      "team": "JAX",
+      "sleeper_player_id": "9487",
+      "full_name": "Parker Washington",
+      "last_updated": "2026-07-29T20:11:32.171716Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2002-03-21",
+      "height": "70",
+      "weight": "204",
+      "college": "Penn State",
+      "years_exp": 3,
+      "number": 11,
+      "depth_chart_order": 2,
+      "depth_chart_position": "SWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Travis (TX)",
+      "news_updated": 1785270960375,
+      "ktc": {
+        "age": 24.4,
+        "pickRound": 6,
+        "pickNum": 8,
+        "isTrending": false,
+        "draftYear": 2023,
+        "byeWeek": 7,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 3707,
+          "rank": 108,
+          "positionalRank": 34,
+          "overallTier": 16,
+          "positionalTier": 8,
+          "tep": {
+            "value": 3707,
+            "rank": 108,
+            "positionalRank": 34,
+            "overallTier": 16,
+            "positionalTier": 8
+          },
+          "tepp": {
+            "value": 3707,
+            "rank": 111,
+            "positionalRank": 34,
+            "overallTier": 16,
+            "positionalTier": 8
+          },
+          "teppp": {
+            "value": 3707,
+            "rank": 118,
+            "positionalRank": 34,
+            "overallTier": 19,
+            "positionalTier": 8
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 8.43,
+        "total_points": 126.5,
+        "games_played": 15
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 97.9,
+        "started": 48.6
+      }
+    },
+    {
+      "id": 12,
+      "playerName": "CeeDee Lamb",
+      "position": "WR",
+      "team": "DAL",
+      "sleeper_player_id": "6786",
+      "full_name": "CeeDee Lamb",
+      "last_updated": "2026-07-29T20:11:32.741914Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1999-04-08",
+      "height": "74",
+      "weight": "198",
+      "college": "Oklahoma",
+      "years_exp": 6,
+      "number": 88,
+      "depth_chart_order": 1,
+      "depth_chart_position": "RWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Foster (TX)",
+      "news_updated": 1784901654694,
+      "ktc": {
+        "age": 27.3,
+        "pickRound": 1,
+        "pickNum": 17,
+        "isTrending": false,
+        "draftYear": 2020,
+        "byeWeek": 14,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 7162,
+          "rank": 19,
+          "positionalRank": 7,
+          "overallTier": 5,
+          "positionalTier": 2,
+          "tep": {
+            "value": 7162,
+            "rank": 19,
+            "positionalRank": 7,
+            "overallTier": 5,
+            "positionalTier": 2
+          },
+          "tepp": {
+            "value": 7162,
+            "rank": 20,
+            "positionalRank": 7,
+            "overallTier": 4,
+            "positionalTier": 2
+          },
+          "teppp": {
+            "value": 7162,
+            "rank": 21,
+            "positionalRank": 7,
+            "overallTier": 7,
+            "positionalTier": 2
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 12.5,
+        "total_points": 162.5,
+        "games_played": 13
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 99.6,
+        "started": 99.0
+      }
+    },
+    {
+      "id": 14,
+      "playerName": "Bucky Irving",
+      "position": "RB",
+      "team": "TB",
+      "sleeper_player_id": "11584",
+      "full_name": "Bucky Irving",
+      "last_updated": "2026-07-29T20:11:32.749899Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2002-08-19",
+      "height": "70",
+      "weight": "195",
+      "college": "Oregon",
+      "years_exp": 2,
+      "number": 7,
+      "depth_chart_order": 1,
+      "depth_chart_position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Hillcrest (IL)",
+      "news_updated": 1785338710907,
+      "ktc": {
+        "age": 23.9,
+        "pickRound": 4,
+        "pickNum": 25,
+        "isTrending": false,
+        "draftYear": 2024,
+        "byeWeek": 10,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 4715,
+          "rank": 79,
+          "positionalRank": 19,
+          "overallTier": 13,
+          "positionalTier": 6,
+          "tep": {
+            "value": 4715,
+            "rank": 79,
+            "positionalRank": 19,
+            "overallTier": 13,
+            "positionalTier": 6
+          },
+          "tepp": {
+            "value": 4715,
+            "rank": 80,
+            "positionalRank": 19,
+            "overallTier": 11,
+            "positionalTier": 6
+          },
+          "teppp": {
+            "value": 4715,
+            "rank": 81,
+            "positionalRank": 19,
+            "overallTier": 14,
+            "positionalTier": 6
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 12.58,
+        "total_points": 113.2,
+        "games_played": 9
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 99.6,
+        "started": 93.2
+      }
+    },
+    {
+      "id": 16,
+      "playerName": "Kendall Milton",
+      "position": "RB",
+      "team": "CIN",
+      "sleeper_player_id": "11649",
+      "full_name": "Kendall Milton",
+      "last_updated": "2026-07-29T20:11:32.263871Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2002-02-10",
+      "height": "73",
+      "weight": "230",
+      "college": "Georgia",
+      "years_exp": 2,
+      "number": 36,
+      "depth_chart_order": 5,
+      "depth_chart_position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Buchanan (CA)",
+      "news_updated": 1771617656337,
+      "ktc": {
+        "age": 24.5,
+        "pickRound": 0,
+        "pickNum": 0,
+        "isTrending": false,
+        "draftYear": 2024,
+        "byeWeek": 6,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 936,
+          "rank": 452,
+          "positionalRank": 114,
+          "overallTier": 19,
+          "positionalTier": 21,
+          "tep": {
+            "value": 936,
+            "rank": 452,
+            "positionalRank": 114,
+            "overallTier": 19,
+            "positionalTier": 21
+          },
+          "tepp": {
+            "value": 936,
+            "rank": 472,
+            "positionalRank": 114,
+            "overallTier": 20,
+            "positionalTier": 21
+          },
+          "teppp": {
+            "value": 936,
+            "rank": 500,
+            "positionalRank": 114,
+            "overallTier": 21,
+            "positionalTier": 21
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 0.01,
+        "total_points": 0.2,
+        "games_played": 16
+      }
+    },
+    {
+      "id": 17,
+      "playerName": "Jerry Jeudy",
+      "position": "WR",
+      "team": "CLE",
+      "sleeper_player_id": "6783",
+      "full_name": "Jerry Jeudy",
+      "last_updated": "2026-07-29T20:11:32.780949Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1999-04-24",
+      "height": "73",
+      "weight": "195",
+      "college": "Alabama",
+      "years_exp": 6,
+      "number": 3,
+      "depth_chart_order": 1,
+      "depth_chart_position": "RWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Deerfield Beach (FL)",
+      "news_updated": 1785352811733,
+      "ktc": {
+        "age": 27.3,
+        "pickRound": 1,
+        "pickNum": 15,
+        "isTrending": false,
+        "draftYear": 2020,
+        "byeWeek": 11,
+        "injury": {
+          "injuryName": "Questionable",
+          "injuryCode": 2,
+          "injuryArea": "Hamstring",
+          "injuryReturn": "Aug 1, 2026"
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 2480,
+          "rank": 228,
+          "positionalRank": 81,
+          "overallTier": 19,
+          "positionalTier": 14,
+          "tep": {
+            "value": 2480,
+            "rank": 228,
+            "positionalRank": 81,
+            "overallTier": 19,
+            "positionalTier": 14
+          },
+          "tepp": {
+            "value": 2480,
+            "rank": 234,
+            "positionalRank": 81,
+            "overallTier": 20,
+            "positionalTier": 14
+          },
+          "teppp": {
+            "value": 2480,
+            "rank": 238,
+            "positionalRank": 81,
+            "overallTier": 21,
+            "positionalTier": 14
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 5.78,
+        "total_points": 92.5,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 93.3,
+        "started": 8.3
+      }
+    },
+    {
+      "id": 18,
+      "playerName": "Jacob Cowing",
+      "position": "WR",
+      "team": "SF",
+      "sleeper_player_id": "11616",
+      "full_name": "Jacob Cowing",
+      "last_updated": "2026-07-29T20:11:32.818484Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2001-02-04",
+      "height": "69",
+      "weight": "171",
+      "college": "Arizona",
+      "years_exp": 2,
+      "number": 19,
+      "depth_chart_order": 8,
+      "depth_chart_position": "SWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Maricopa (AZ)",
+      "news_updated": 1782253224142,
+      "ktc": {
+        "age": 25.5,
+        "pickRound": 4,
+        "pickNum": 35,
+        "isTrending": false,
+        "draftYear": 2024,
+        "byeWeek": 8,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1128,
+          "rank": 421,
+          "positionalRank": 155,
+          "overallTier": 19,
+          "positionalTier": 19,
+          "tep": {
+            "value": 1128,
+            "rank": 421,
+            "positionalRank": 155,
+            "overallTier": 19,
+            "positionalTier": 19
+          },
+          "tepp": {
+            "value": 1128,
+            "rank": 423,
+            "positionalRank": 155,
+            "overallTier": 20,
+            "positionalTier": 19
+          },
+          "teppp": {
+            "value": 1128,
+            "rank": 438,
+            "positionalRank": 155,
+            "overallTier": 21,
+            "positionalTier": 19
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 0.0,
+        "total_points": 0.0,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 10.8,
+        "started": 0.3
+      }
+    },
+    {
+      "id": 22,
+      "playerName": "Kayshon Boutte",
+      "position": "WR",
+      "team": "NE",
+      "sleeper_player_id": "9504",
+      "full_name": "Kayshon Boutte",
+      "last_updated": "2026-07-29T20:11:32.779824Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2002-05-07",
+      "height": "71",
+      "weight": "203",
+      "college": "LSU",
+      "years_exp": 3,
+      "number": 9,
+      "depth_chart_order": 3,
+      "depth_chart_position": "LWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Westgate (LA)",
+      "news_updated": 1785178520263,
+      "ktc": {
+        "age": 24.2,
+        "pickRound": 6,
+        "pickNum": 10,
+        "isTrending": false,
+        "draftYear": 2023,
+        "byeWeek": 11,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 2515,
+          "rank": 221,
+          "positionalRank": 79,
+          "overallTier": 19,
+          "positionalTier": 14,
+          "tep": {
+            "value": 2515,
+            "rank": 221,
+            "positionalRank": 79,
+            "overallTier": 19,
+            "positionalTier": 14
+          },
+          "tepp": {
+            "value": 2515,
+            "rank": 229,
+            "positionalRank": 79,
+            "overallTier": 20,
+            "positionalTier": 14
+          },
+          "teppp": {
+            "value": 2515,
+            "rank": 234,
+            "positionalRank": 79,
+            "overallTier": 21,
+            "positionalTier": 14
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 8.02,
+        "total_points": 104.2,
+        "games_played": 13
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 86.1,
+        "started": 4.9
+      }
+    },
+    {
+      "id": 24,
+      "playerName": "Omarion Hampton",
+      "position": "RB",
+      "team": "LAC",
+      "sleeper_player_id": "12507",
+      "full_name": "Omarion Hampton",
+      "last_updated": "2026-07-29T20:11:32.741592Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2003-03-16",
+      "height": "72",
+      "weight": "220",
+      "college": "North Carolina",
+      "years_exp": 1,
+      "number": 8,
+      "depth_chart_order": 1,
+      "depth_chart_position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Cleveland (NC)",
+      "news_updated": 1784922056465,
+      "ktc": {
+        "age": 23.4,
+        "pickRound": 1,
+        "pickNum": 22,
+        "isTrending": false,
+        "draftYear": 2025,
+        "byeWeek": 7,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 7037,
+          "rank": 24,
+          "positionalRank": 5,
+          "overallTier": 5,
+          "positionalTier": 2,
+          "tep": {
+            "value": 7037,
+            "rank": 24,
+            "positionalRank": 5,
+            "overallTier": 5,
+            "positionalTier": 2
+          },
+          "tepp": {
+            "value": 7037,
+            "rank": 25,
+            "positionalRank": 5,
+            "overallTier": 4,
+            "positionalTier": 2
+          },
+          "teppp": {
+            "value": 7037,
+            "rank": 25,
+            "positionalRank": 5,
+            "overallTier": 7,
+            "positionalTier": 2
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 7.48,
+        "total_points": 119.7,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 99.6,
+        "started": 97.7
+      }
+    },
+    {
+      "id": 25,
+      "playerName": "Jaleel McLaughlin",
+      "position": "RB",
+      "team": "DEN",
+      "sleeper_player_id": "11439",
+      "full_name": "Jaleel McLaughlin",
+      "last_updated": "2026-07-29T20:11:32.244445Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2000-09-13",
+      "height": "67",
+      "weight": "187",
+      "college": "Youngstown State",
+      "years_exp": 3,
+      "number": 38,
+      "depth_chart_order": 5,
+      "depth_chart_position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Forest Hills (NC)",
+      "news_updated": 1784044832373,
+      "ktc": {
+        "age": 25.9,
+        "pickRound": 0,
+        "pickNum": 0,
+        "isTrending": false,
+        "draftYear": 2023,
+        "byeWeek": 10,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1338,
+          "rank": 378,
+          "positionalRank": 94,
+          "overallTier": 19,
+          "positionalTier": 20,
+          "tep": {
+            "value": 1338,
+            "rank": 378,
+            "positionalRank": 94,
+            "overallTier": 19,
+            "positionalTier": 20
+          },
+          "tepp": {
+            "value": 1338,
+            "rank": 384,
+            "positionalRank": 94,
+            "overallTier": 20,
+            "positionalTier": 20
+          },
+          "teppp": {
+            "value": 1338,
+            "rank": 385,
+            "positionalRank": 94,
+            "overallTier": 21,
+            "positionalTier": 20
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 3.3,
+        "total_points": 23.1,
+        "games_played": 7
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 17.0,
+        "started": 0.3
+      }
+    },
+    {
+      "id": 28,
+      "playerName": "Adam Randall",
+      "position": "RB",
+      "team": "BAL",
+      "sleeper_player_id": "13302",
+      "full_name": "Adam Randall",
+      "last_updated": "2026-07-29T20:11:32.243887Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2004-07-14",
+      "height": "75",
+      "weight": "232",
+      "college": "Clemson",
+      "years_exp": 0,
+      "number": 23,
+      "depth_chart_order": 3,
+      "depth_chart_position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Myrtle Beach (SC)",
+      "news_updated": 1784743816268,
+      "ktc": {
+        "age": -1.0,
+        "pickRound": 5,
+        "pickNum": 34,
+        "isTrending": false,
+        "draftYear": 2026,
+        "byeWeek": 13,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1449,
+          "rank": 363,
+          "positionalRank": 90,
+          "overallTier": 19,
+          "positionalTier": 20,
+          "tep": {
+            "value": 1449,
+            "rank": 363,
+            "positionalRank": 90,
+            "overallTier": 19,
+            "positionalTier": 20
+          },
+          "tepp": {
+            "value": 1449,
+            "rank": 369,
+            "positionalRank": 90,
+            "overallTier": 20,
+            "positionalTier": 20
+          },
+          "teppp": {
+            "value": 1449,
+            "rank": 370,
+            "positionalRank": 90,
+            "overallTier": 21,
+            "positionalTier": 20
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "research_latest": {
+        "week": 1,
+        "owned": 80.1,
+        "started": 0.5
+      }
+    },
+    {
+      "id": 31,
+      "playerName": "Devontez Walker",
+      "position": "WR",
+      "team": "BAL",
+      "sleeper_player_id": "11629",
+      "full_name": "Devontez Walker",
+      "last_updated": "2026-07-29T20:11:32.242265Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2001-06-19",
+      "height": "73",
+      "weight": "198",
+      "college": "North Carolina",
+      "years_exp": 2,
+      "number": 81,
+      "depth_chart_order": 5,
+      "depth_chart_position": "RWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "West Charlotte (NC)",
+      "news_updated": 1782240621352,
+      "ktc": {
+        "age": 25.1,
+        "pickRound": 4,
+        "pickNum": 13,
+        "isTrending": false,
+        "draftYear": 2024,
+        "byeWeek": 13,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1398,
+          "rank": 373,
+          "positionalRank": 135,
+          "overallTier": 19,
+          "positionalTier": 19,
+          "tep": {
+            "value": 1398,
+            "rank": 373,
+            "positionalRank": 135,
+            "overallTier": 19,
+            "positionalTier": 19
+          },
+          "tepp": {
+            "value": 1398,
+            "rank": 380,
+            "positionalRank": 135,
+            "overallTier": 20,
+            "positionalTier": 19
+          },
+          "teppp": {
+            "value": 1398,
+            "rank": 381,
+            "positionalRank": 135,
+            "overallTier": 21,
+            "positionalTier": 19
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 2.09,
+        "total_points": 23.0,
+        "games_played": 11
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 14.9,
+        "started": 0.2
+      }
+    },
+    {
+      "id": 36,
+      "playerName": "Oronde Gadsden",
+      "position": "TE",
+      "team": "LAC",
+      "sleeper_player_id": "12493",
+      "full_name": "Oronde Gadsden",
+      "last_updated": "2026-07-29T20:11:32.777134Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2003-06-25",
+      "height": "77",
+      "weight": "236",
+      "college": "Syracuse",
+      "years_exp": 1,
+      "number": 86,
+      "depth_chart_order": 1,
+      "depth_chart_position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "American Heritage (FL)",
+      "news_updated": 1784211057427,
+      "ktc": {
+        "age": 23.1,
+        "pickRound": 5,
+        "pickNum": 27,
+        "isTrending": false,
+        "draftYear": 2025,
+        "byeWeek": 7,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 3936,
+          "rank": 98,
+          "positionalRank": 10,
+          "overallTier": 15,
+          "positionalTier": 5,
+          "tep": {
+            "value": 3936,
+            "rank": 98,
+            "positionalRank": 10,
+            "overallTier": 15,
+            "positionalTier": 5
+          },
+          "tepp": {
+            "value": 4328,
+            "rank": 90,
+            "positionalRank": 10,
+            "overallTier": 12,
+            "positionalTier": 5
+          },
+          "teppp": {
+            "value": 4719,
+            "rank": 80,
+            "positionalRank": 10,
+            "overallTier": 14,
+            "positionalTier": 5
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 9.08,
+        "total_points": 127.1,
+        "games_played": 14
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 98.6,
+        "started": 48.0
+      }
+    },
+    {
+      "id": 37,
+      "playerName": "LaJohntay Wester",
+      "position": "WR",
+      "team": "BAL",
+      "sleeper_player_id": "12699",
+      "full_name": "LaJohntay Wester",
+      "last_updated": "2026-07-29T20:11:32.275417Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2002-03-29",
+      "height": "69",
+      "weight": "170",
+      "college": "Colorado",
+      "years_exp": 1,
+      "number": 10,
+      "depth_chart_order": 7,
+      "depth_chart_position": "SWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Palmetto (FL)",
+      "news_updated": 1782249624074,
+      "ktc": {
+        "age": 24.3,
+        "pickRound": 6,
+        "pickNum": 27,
+        "isTrending": false,
+        "draftYear": 2025,
+        "byeWeek": 13,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 575,
+          "rank": 529,
+          "positionalRank": 182,
+          "overallTier": 19,
+          "positionalTier": 20,
+          "tep": {
+            "value": 575,
+            "rank": 529,
+            "positionalRank": 182,
+            "overallTier": 19,
+            "positionalTier": 20
+          },
+          "tepp": {
+            "value": 575,
+            "rank": 533,
+            "positionalRank": 182,
+            "overallTier": 20,
+            "positionalTier": 20
+          },
+          "teppp": {
+            "value": 575,
+            "rank": 533,
+            "positionalRank": 182,
+            "overallTier": 21,
+            "positionalTier": 20
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": -0.12,
+        "total_points": -2.0,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 2.7,
+        "started": 0.1
+      }
+    },
+    {
+      "id": 40,
+      "playerName": "Kyle Pitts",
+      "position": "TE",
+      "team": "ATL",
+      "sleeper_player_id": "7553",
+      "full_name": "Kyle Pitts",
+      "last_updated": "2026-07-29T20:11:32.759669Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2000-10-06",
+      "height": "78",
+      "weight": "250",
+      "college": "Florida",
+      "years_exp": 5,
+      "number": 8,
+      "depth_chart_order": 1,
+      "depth_chart_position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Archbishop Wood (PA)",
+      "news_updated": 1784227558936,
+      "ktc": {
+        "age": 25.8,
+        "pickRound": 1,
+        "pickNum": 4,
+        "isTrending": false,
+        "draftYear": 2021,
+        "byeWeek": 11,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 4983,
+          "rank": 66,
+          "positionalRank": 8,
+          "overallTier": 12,
+          "positionalTier": 3,
+          "tep": {
+            "value": 4983,
+            "rank": 66,
+            "positionalRank": 8,
+            "overallTier": 12,
+            "positionalTier": 3
+          },
+          "tepp": {
+            "value": 5465,
+            "rank": 53,
+            "positionalRank": 8,
+            "overallTier": 9,
+            "positionalTier": 3
+          },
+          "teppp": {
+            "value": 5946,
+            "rank": 41,
+            "positionalRank": 8,
+            "overallTier": 10,
+            "positionalTier": 3
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 12.44,
+        "total_points": 199.0,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 99.4,
+        "started": 82.3
+      }
+    },
+    {
+      "id": 44,
+      "playerName": "Joe Flacco",
+      "position": "QB",
+      "team": "CIN",
+      "sleeper_player_id": "19",
+      "full_name": "Joe Flacco",
+      "last_updated": "2026-07-29T20:11:32.270590Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1985-01-16",
+      "height": "78",
+      "weight": "245",
+      "college": "Delaware",
+      "years_exp": 18,
+      "number": 16,
+      "depth_chart_order": 2,
+      "depth_chart_position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Audubon (NJ)",
+      "news_updated": 1781961641331,
+      "ktc": {
+        "age": 41.5,
+        "pickRound": 1,
+        "pickNum": 18,
+        "isTrending": false,
+        "draftYear": 2008,
+        "byeWeek": 6,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1013,
+          "rank": 440,
+          "positionalRank": 63,
+          "overallTier": 19,
+          "positionalTier": 15,
+          "tep": {
+            "value": 1013,
+            "rank": 440,
+            "positionalRank": 63,
+            "overallTier": 19,
+            "positionalTier": 15
+          },
+          "tepp": {
+            "value": 1013,
+            "rank": 446,
+            "positionalRank": 63,
+            "overallTier": 20,
+            "positionalTier": 15
+          },
+          "teppp": {
+            "value": 1013,
+            "rank": 483,
+            "positionalRank": 63,
+            "overallTier": 21,
+            "positionalTier": 15
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 9.15,
+        "total_points": 146.46,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 39.3,
+        "started": 0.1
+      }
+    },
+    {
+      "id": 56,
+      "playerName": "Jake Tonges",
+      "position": "TE",
+      "team": "SF",
+      "sleeper_player_id": "8698",
+      "full_name": "Jake Tonges",
+      "last_updated": "2026-07-29T20:11:32.216239Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1999-07-08",
+      "height": "76",
+      "weight": "240",
+      "college": "California",
+      "years_exp": 4,
+      "number": 88,
+      "depth_chart_order": 2,
+      "depth_chart_position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Los Gatos (CA)",
+      "news_updated": 1785182147831,
+      "ktc": {
+        "age": 27.0,
+        "pickRound": 0,
+        "pickNum": 0,
+        "isTrending": false,
+        "draftYear": 2022,
+        "byeWeek": 8,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 2465,
+          "rank": 231,
+          "positionalRank": 39,
+          "overallTier": 19,
+          "positionalTier": 9,
+          "tep": {
+            "value": 2465,
+            "rank": 231,
+            "positionalRank": 39,
+            "overallTier": 19,
+            "positionalTier": 9
+          },
+          "tepp": {
+            "value": 2745,
+            "rank": 193,
+            "positionalRank": 39,
+            "overallTier": 20,
+            "positionalTier": 9
+          },
+          "teppp": {
+            "value": 3026,
+            "rank": 176,
+            "positionalRank": 39,
+            "overallTier": 21,
+            "positionalTier": 9
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 5.83,
+        "total_points": 93.3,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 65.3,
+        "started": 3.9
+      }
+    },
+    {
+      "id": 68,
+      "playerName": "Davis Mills",
+      "position": "QB",
+      "team": "HOU",
+      "sleeper_player_id": "7585",
+      "full_name": "Davis Mills",
+      "last_updated": "2026-07-29T20:11:32.281374Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1998-10-21",
+      "height": "76",
+      "weight": "225",
+      "college": "Stanford",
+      "years_exp": 5,
+      "number": 10,
+      "depth_chart_order": 2,
+      "depth_chart_position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Greater Atlanta Christian School (GA)",
+      "news_updated": 1784337923253,
+      "ktc": {
+        "age": 27.8,
+        "pickRound": 3,
+        "pickNum": 3,
+        "isTrending": false,
+        "draftYear": 2021,
+        "byeWeek": 8,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1187,
+          "rank": 410,
+          "positionalRank": 56,
+          "overallTier": 19,
+          "positionalTier": 14,
+          "tep": {
+            "value": 1187,
+            "rank": 410,
+            "positionalRank": 56,
+            "overallTier": 19,
+            "positionalTier": 14
+          },
+          "tepp": {
+            "value": 1187,
+            "rank": 411,
+            "positionalRank": 56,
+            "overallTier": 20,
+            "positionalTier": 14
+          },
+          "teppp": {
+            "value": 1187,
+            "rank": 417,
+            "positionalRank": 56,
+            "overallTier": 21,
+            "positionalTier": 14
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 4.12,
+        "total_points": 65.96,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 23.5,
+        "started": 0.2
+      }
+    },
+    {
+      "id": 72,
+      "playerName": "Drew Lock",
+      "position": "QB",
+      "team": "SEA",
+      "sleeper_player_id": "5854",
+      "full_name": "Drew Lock",
+      "last_updated": "2026-07-29T20:11:32.280549Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1996-11-10",
+      "height": "76",
+      "weight": "228",
+      "college": "Missouri",
+      "years_exp": 7,
+      "number": 2,
+      "depth_chart_order": 2,
+      "depth_chart_position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Lee's Summit (MO)",
+      "news_updated": 1779920430745,
+      "ktc": {
+        "age": 29.7,
+        "pickRound": 2,
+        "pickNum": 10,
+        "isTrending": false,
+        "draftYear": 2019,
+        "byeWeek": 11,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 867,
+          "rank": 465,
+          "positionalRank": 67,
+          "overallTier": 19,
+          "positionalTier": 15,
+          "tep": {
+            "value": 867,
+            "rank": 465,
+            "positionalRank": 67,
+            "overallTier": 19,
+            "positionalTier": 15
+          },
+          "tepp": {
+            "value": 867,
+            "rank": 499,
+            "positionalRank": 67,
+            "overallTier": 20,
+            "positionalTier": 15
+          },
+          "teppp": {
+            "value": 867,
+            "rank": 512,
+            "positionalRank": 67,
+            "overallTier": 21,
+            "positionalTier": 15
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 0.01,
+        "total_points": 0.1,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 5.4,
+        "started": 0.0
+      }
+    },
+    {
+      "id": 77,
+      "playerName": "Audric Estime",
+      "position": "RB",
+      "team": "NO",
+      "sleeper_player_id": "11579",
+      "full_name": "Audric Estime",
+      "last_updated": "2026-07-29T20:11:32.236946Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2003-09-06",
+      "height": "71",
+      "weight": "227",
+      "college": "Notre Dame",
+      "years_exp": 2,
+      "number": 30,
+      "depth_chart_order": 5,
+      "depth_chart_position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Saint Joseph Regional (NJ)",
+      "news_updated": 1783450831333,
+      "ktc": {
+        "age": 22.9,
+        "pickRound": 5,
+        "pickNum": 12,
+        "isTrending": false,
+        "draftYear": 2024,
+        "byeWeek": 8,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1514,
+          "rank": 353,
+          "positionalRank": 86,
+          "overallTier": 19,
+          "positionalTier": 20,
+          "tep": {
+            "value": 1514,
+            "rank": 353,
+            "positionalRank": 86,
+            "overallTier": 19,
+            "positionalTier": 20
+          },
+          "tepp": {
+            "value": 1514,
+            "rank": 357,
+            "positionalRank": 86,
+            "overallTier": 20,
+            "positionalTier": 20
+          },
+          "teppp": {
+            "value": 1514,
+            "rank": 362,
+            "positionalRank": 86,
+            "overallTier": 21,
+            "positionalTier": 20
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 2.07,
+        "total_points": 29.0,
+        "games_played": 14
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 26.4,
+        "started": 0.8
+      }
+    },
+    {
+      "id": 78,
+      "playerName": "Dak Prescott",
+      "position": "QB",
+      "team": "DAL",
+      "sleeper_player_id": "3294",
+      "full_name": "Dak Prescott",
+      "last_updated": "2026-07-29T20:11:32.758225Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1993-07-29",
+      "height": "74",
+      "weight": "230",
+      "college": "Mississippi State",
+      "years_exp": 10,
+      "number": 4,
+      "depth_chart_order": 1,
+      "depth_chart_position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Haughton (LA)",
+      "news_updated": 1785352211656,
+      "ktc": {
+        "age": 33.0,
+        "pickRound": 4,
+        "pickNum": 37,
+        "isTrending": false,
+        "draftYear": 2016,
+        "byeWeek": 14,
+        "injury": {
+          "injuryName": "Questionable",
+          "injuryCode": 2,
+          "injuryArea": "Knee",
+          "injuryReturn": "Aug 1, 2026"
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 4953,
+          "rank": 69,
+          "positionalRank": 17,
+          "overallTier": 12,
+          "positionalTier": 5,
+          "tep": {
+            "value": 4953,
+            "rank": 69,
+            "positionalRank": 17,
+            "overallTier": 12,
+            "positionalTier": 5
+          },
+          "tepp": {
+            "value": 4953,
+            "rank": 70,
+            "positionalRank": 17,
+            "overallTier": 10,
+            "positionalTier": 5
+          },
+          "teppp": {
+            "value": 4953,
+            "rank": 70,
+            "positionalRank": 17,
+            "overallTier": 13,
+            "positionalTier": 5
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 19.57,
+        "total_points": 313.08,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 99.2,
+        "started": 78.2
+      }
+    },
+    {
+      "id": 79,
+      "playerName": "Antonio Williams",
+      "position": "WR",
+      "team": "WAS",
+      "sleeper_player_id": "13301",
+      "full_name": "Antonio Williams",
+      "last_updated": "2026-07-29T20:11:32.797953Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2004-07-14",
+      "height": "71",
+      "weight": "195",
+      "college": "Clemson",
+      "years_exp": 0,
+      "number": 14,
+      "depth_chart_order": 2,
+      "depth_chart_position": "SWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Dutch Fork (SC)",
+      "news_updated": 1784916655889,
+      "ktc": {
+        "age": -1.0,
+        "pickRound": 3,
+        "pickNum": 7,
+        "isTrending": false,
+        "draftYear": 2026,
+        "byeWeek": 7,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 3052,
+          "rank": 158,
+          "positionalRank": 57,
+          "overallTier": 18,
+          "positionalTier": 11,
+          "tep": {
+            "value": 3052,
+            "rank": 158,
+            "positionalRank": 57,
+            "overallTier": 18,
+            "positionalTier": 11
+          },
+          "tepp": {
+            "value": 3052,
+            "rank": 162,
+            "positionalRank": 57,
+            "overallTier": 19,
+            "positionalTier": 11
+          },
+          "teppp": {
+            "value": 3052,
+            "rank": 173,
+            "positionalRank": 57,
+            "overallTier": 21,
+            "positionalTier": 11
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "research_latest": {
+        "week": 1,
+        "owned": 96.9,
+        "started": 8.3
+      }
+    },
+    {
+      "id": 80,
+      "playerName": "Matthew Stafford",
+      "position": "QB",
+      "team": "LAR",
+      "sleeper_player_id": "421",
+      "full_name": "Matthew Stafford",
+      "last_updated": "2026-07-29T20:11:32.768287Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1988-02-07",
+      "height": "75",
+      "weight": "214",
+      "college": "Georgia",
+      "years_exp": 17,
+      "number": 9,
+      "depth_chart_order": 1,
+      "depth_chart_position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Highland Park (TX)",
+      "news_updated": 1785011703922,
+      "ktc": {
+        "age": 38.5,
+        "pickRound": 1,
+        "pickNum": 1,
+        "isTrending": false,
+        "draftYear": 2009,
+        "byeWeek": 11,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 3850,
+          "rank": 104,
+          "positionalRank": 26,
+          "overallTier": 15,
+          "positionalTier": 7,
+          "tep": {
+            "value": 3850,
+            "rank": 104,
+            "positionalRank": 26,
+            "overallTier": 15,
+            "positionalTier": 7
+          },
+          "tepp": {
+            "value": 3850,
+            "rank": 108,
+            "positionalRank": 26,
+            "overallTier": 15,
+            "positionalTier": 7
+          },
+          "teppp": {
+            "value": 3850,
+            "rank": 109,
+            "positionalRank": 26,
+            "overallTier": 19,
+            "positionalTier": 7
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 20.23,
+        "total_points": 323.72,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 98.7,
+        "started": 45.3
+      }
+    },
+    {
+      "id": 81,
+      "playerName": "Johnny Wilson",
+      "position": "WR",
+      "team": "PHI",
+      "sleeper_player_id": "11636",
+      "full_name": "Johnny Wilson",
+      "last_updated": "2026-07-29T20:11:32.270867Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2001-04-03",
+      "height": "78",
+      "weight": "228",
+      "college": "Florida State",
+      "years_exp": 2,
+      "number": 89,
+      "depth_chart_order": 10,
+      "depth_chart_position": "LWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Calabasas (CA)",
+      "news_updated": 1782256824855,
+      "ktc": {
+        "age": 25.3,
+        "pickRound": 6,
+        "pickNum": 9,
+        "isTrending": false,
+        "draftYear": 2024,
+        "byeWeek": 10,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 669,
+          "rank": 514,
+          "positionalRank": 179,
+          "overallTier": 19,
+          "positionalTier": 20,
+          "tep": {
+            "value": 669,
+            "rank": 514,
+            "positionalRank": 179,
+            "overallTier": 19,
+            "positionalTier": 20
+          },
+          "tepp": {
+            "value": 669,
+            "rank": 525,
+            "positionalRank": 179,
+            "overallTier": 20,
+            "positionalTier": 20
+          },
+          "teppp": {
+            "value": 669,
+            "rank": 528,
+            "positionalRank": 179,
+            "overallTier": 21,
+            "positionalTier": 20
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 0.0,
+        "total_points": 0.0,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 4.2,
+        "started": 0.1
+      }
+    },
+    {
+      "id": 82,
+      "playerName": "Khalil Shakir",
+      "position": "WR",
+      "team": "BUF",
+      "sleeper_player_id": "8134",
+      "full_name": "Khalil Shakir",
+      "last_updated": "2026-07-29T20:11:32.771163Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2000-02-03",
+      "height": "72",
+      "weight": "190",
+      "college": "Boise State",
+      "years_exp": 4,
+      "number": 10,
+      "depth_chart_order": 2,
+      "depth_chart_position": "SWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Vista Murrieta (CA)",
+      "news_updated": 1784828712780,
+      "ktc": {
+        "age": 26.5,
+        "pickRound": 5,
+        "pickNum": 5,
+        "isTrending": false,
+        "draftYear": 2022,
+        "byeWeek": 7,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 2856,
+          "rank": 173,
+          "positionalRank": 63,
+          "overallTier": 18,
+          "positionalTier": 12,
+          "tep": {
+            "value": 2856,
+            "rank": 173,
+            "positionalRank": 63,
+            "overallTier": 18,
+            "positionalTier": 12
+          },
+          "tepp": {
+            "value": 2856,
+            "rank": 181,
+            "positionalRank": 63,
+            "overallTier": 20,
+            "positionalTier": 12
+          },
+          "teppp": {
+            "value": 2856,
+            "rank": 190,
+            "positionalRank": 63,
+            "overallTier": 21,
+            "positionalTier": 12
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 8.15,
+        "total_points": 130.4,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 97.4,
+        "started": 25.5
+      }
+    },
+    {
+      "id": 83,
+      "playerName": "Noah Gray",
+      "position": "TE",
+      "team": "KC",
+      "sleeper_player_id": "7828",
+      "full_name": "Noah Gray",
+      "last_updated": "2026-07-29T20:11:32.805389Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1999-04-30",
+      "height": "75",
+      "weight": "240",
+      "college": "Duke",
+      "years_exp": 5,
+      "number": 83,
+      "depth_chart_order": 2,
+      "depth_chart_position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Leominster (MA)",
+      "news_updated": 1785088811338,
+      "ktc": {
+        "age": 27.2,
+        "pickRound": 5,
+        "pickNum": 18,
+        "isTrending": false,
+        "draftYear": 2021,
+        "byeWeek": 5,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1954,
+          "rank": 290,
+          "positionalRank": 49,
+          "overallTier": 19,
+          "positionalTier": 11,
+          "tep": {
+            "value": 1954,
+            "rank": 290,
+            "positionalRank": 49,
+            "overallTier": 19,
+            "positionalTier": 11
+          },
+          "tepp": {
+            "value": 2199,
+            "rank": 262,
+            "positionalRank": 49,
+            "overallTier": 20,
+            "positionalTier": 11
+          },
+          "teppp": {
+            "value": 2444,
+            "rank": 242,
+            "positionalRank": 49,
+            "overallTier": 21,
+            "positionalTier": 11
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 2.19,
+        "total_points": 32.8,
+        "games_played": 15
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 40.1,
+        "started": 1.6
+      }
+    },
+    {
+      "id": 85,
+      "playerName": "Joe Milton",
+      "position": "QB",
+      "team": "DAL",
+      "sleeper_player_id": "11557",
+      "full_name": "Joe Milton",
+      "last_updated": "2026-07-29T20:11:32.253703Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2000-03-06",
+      "height": "77",
+      "weight": "236",
+      "college": "Tennessee",
+      "years_exp": 2,
+      "number": 10,
+      "depth_chart_order": 3,
+      "depth_chart_position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Olympia (FL)",
+      "news_updated": 1781102426657,
+      "ktc": {
+        "age": 26.4,
+        "pickRound": 6,
+        "pickNum": 17,
+        "isTrending": false,
+        "draftYear": 2024,
+        "byeWeek": 14,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1578,
+          "rank": 344,
+          "positionalRank": 48,
+          "overallTier": 19,
+          "positionalTier": 13,
+          "tep": {
+            "value": 1578,
+            "rank": 344,
+            "positionalRank": 48,
+            "overallTier": 19,
+            "positionalTier": 13
+          },
+          "tepp": {
+            "value": 1578,
+            "rank": 349,
+            "positionalRank": 48,
+            "overallTier": 20,
+            "positionalTier": 13
+          },
+          "teppp": {
+            "value": 1578,
+            "rank": 356,
+            "positionalRank": 48,
+            "overallTier": 21,
+            "positionalTier": 13
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 0.32,
+        "total_points": 5.1,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 40.8,
+        "started": 0.2
+      }
+    },
+    {
+      "id": 89,
+      "playerName": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "sleeper_player_id": "5995",
+      "full_name": "Justice Hill",
+      "last_updated": "2026-07-29T20:11:32.237231Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1997-11-14",
+      "height": "70",
+      "weight": "205",
+      "college": "Oklahoma State",
+      "years_exp": 7,
+      "number": 43,
+      "depth_chart_order": 2,
+      "depth_chart_position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Booker T. Washington (OK)",
+      "news_updated": 1785092111691,
+      "ktc": {
+        "age": 28.7,
+        "pickRound": 4,
+        "pickNum": 11,
+        "isTrending": false,
+        "draftYear": 2019,
+        "byeWeek": 13,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1489,
+          "rank": 359,
+          "positionalRank": 88,
+          "overallTier": 19,
+          "positionalTier": 20,
+          "tep": {
+            "value": 1489,
+            "rank": 359,
+            "positionalRank": 88,
+            "overallTier": 19,
+            "positionalTier": 20
+          },
+          "tepp": {
+            "value": 1489,
+            "rank": 364,
+            "positionalRank": 88,
+            "overallTier": 20,
+            "positionalTier": 20
+          },
+          "teppp": {
+            "value": 1489,
+            "rank": 367,
+            "positionalRank": 88,
+            "overallTier": 21,
+            "positionalTier": 20
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 3.65,
+        "total_points": 54.7,
+        "games_played": 15
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 46.0,
+        "started": 0.8
+      }
+    },
+    {
+      "id": 92,
+      "playerName": "Colston Loveland",
+      "position": "TE",
+      "team": "CHI",
+      "sleeper_player_id": "12517",
+      "full_name": "Colston Loveland",
+      "last_updated": "2026-07-29T20:11:32.744539Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2004-04-09",
+      "height": "78",
+      "weight": "241",
+      "college": "Michigan",
+      "years_exp": 1,
+      "number": 84,
+      "depth_chart_order": 1,
+      "depth_chart_position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Gooding (ID)",
+      "news_updated": 1784684409471,
+      "ktc": {
+        "age": 22.3,
+        "pickRound": 1,
+        "pickNum": 10,
+        "isTrending": false,
+        "draftYear": 2025,
+        "byeWeek": 10,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 7048,
+          "rank": 22,
+          "positionalRank": 3,
+          "overallTier": 5,
+          "positionalTier": 2,
+          "tep": {
+            "value": 7048,
+            "rank": 22,
+            "positionalRank": 3,
+            "overallTier": 5,
+            "positionalTier": 2
+          },
+          "tepp": {
+            "value": 7708,
+            "rank": 12,
+            "positionalRank": 3,
+            "overallTier": 3,
+            "positionalTier": 2
+          },
+          "teppp": {
+            "value": 8368,
+            "rank": 10,
+            "positionalRank": 3,
+            "overallTier": 5,
+            "positionalTier": 2
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 9.33,
+        "total_points": 140.0,
+        "games_played": 15
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 99.6,
+        "started": 94.8
+      }
+    },
+    {
+      "id": 97,
+      "playerName": "James Cook",
+      "position": "RB",
+      "team": "BUF",
+      "sleeper_player_id": "8138",
+      "full_name": "James Cook",
+      "last_updated": "2026-07-29T20:11:32.743207Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1999-09-25",
+      "height": "71",
+      "weight": "190",
+      "college": "Georgia",
+      "years_exp": 4,
+      "number": 4,
+      "depth_chart_order": 1,
+      "depth_chart_position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Miami Central (FL)",
+      "news_updated": 1784741415931,
+      "ktc": {
+        "age": 26.8,
+        "pickRound": 2,
+        "pickNum": 31,
+        "isTrending": false,
+        "draftYear": 2022,
+        "byeWeek": 7,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 6120,
+          "rank": 33,
+          "positionalRank": 7,
+          "overallTier": 9,
+          "positionalTier": 3,
+          "tep": {
+            "value": 6120,
+            "rank": 33,
+            "positionalRank": 7,
+            "overallTier": 9,
+            "positionalTier": 3
+          },
+          "tepp": {
+            "value": 6120,
+            "rank": 33,
+            "positionalRank": 7,
+            "overallTier": 7,
+            "positionalTier": 3
+          },
+          "teppp": {
+            "value": 6120,
+            "rank": 36,
+            "positionalRank": 7,
+            "overallTier": 10,
+            "positionalTier": 3
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 17.76,
+        "total_points": 284.2,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 99.7,
+        "started": 99.1
+      }
+    },
+    {
+      "id": 99,
+      "playerName": "Jahan Dotson",
+      "position": "WR",
+      "team": "ATL",
+      "sleeper_player_id": "8119",
+      "full_name": "Jahan Dotson",
+      "last_updated": "2026-07-29T20:11:32.805973Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2000-03-22",
+      "height": "71",
+      "weight": "184",
+      "college": "Penn State",
+      "years_exp": 4,
+      "number": 4,
+      "depth_chart_order": 2,
+      "depth_chart_position": "RWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Nazareth Area (PA)",
+      "news_updated": 1784663107487,
+      "ktc": {
+        "age": 26.4,
+        "pickRound": 1,
+        "pickNum": 16,
+        "isTrending": false,
+        "draftYear": 2022,
+        "byeWeek": 11,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1643,
+          "rank": 333,
+          "positionalRank": 118,
+          "overallTier": 19,
+          "positionalTier": 19,
+          "tep": {
+            "value": 1643,
+            "rank": 333,
+            "positionalRank": 118,
+            "overallTier": 19,
+            "positionalTier": 19
+          },
+          "tepp": {
+            "value": 1643,
+            "rank": 338,
+            "positionalRank": 118,
+            "overallTier": 20,
+            "positionalTier": 19
+          },
+          "teppp": {
+            "value": 1643,
+            "rank": 344,
+            "positionalRank": 118,
+            "overallTier": 21,
+            "positionalTier": 19
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 2.23,
+        "total_points": 35.7,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 38.0,
+        "started": 0.9
+      }
+    },
+    {
+      "id": 106,
+      "playerName": "Efton Chism",
+      "position": "WR",
+      "team": "NE",
+      "sleeper_player_id": "12542",
+      "full_name": "Efton Chism",
+      "last_updated": "2026-07-29T20:11:32.249659Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2001-10-26",
+      "height": "70",
+      "weight": "198",
+      "college": "Eastern Washington",
+      "years_exp": 1,
+      "number": 86,
+      "depth_chart_order": 7,
+      "depth_chart_position": "SWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Monroe (WA)",
+      "news_updated": 1781227248848,
+      "ktc": {
+        "age": 24.8,
+        "pickRound": 0,
+        "pickNum": 0,
+        "isTrending": false,
+        "draftYear": 2025,
+        "byeWeek": 11,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1178,
+          "rank": 415,
+          "positionalRank": 151,
+          "overallTier": 19,
+          "positionalTier": 19,
+          "tep": {
+            "value": 1178,
+            "rank": 415,
+            "positionalRank": 151,
+            "overallTier": 19,
+            "positionalTier": 19
+          },
+          "tepp": {
+            "value": 1178,
+            "rank": 416,
+            "positionalRank": 151,
+            "overallTier": 20,
+            "positionalTier": 19
+          },
+          "teppp": {
+            "value": 1178,
+            "rank": 426,
+            "positionalRank": 151,
+            "overallTier": 21,
+            "positionalTier": 19
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 1.57,
+        "total_points": 11.0,
+        "games_played": 7
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 18.7,
+        "started": 0.2
+      }
+    },
+    {
+      "id": 108,
+      "playerName": "Jauan Jennings",
+      "position": "WR",
+      "team": "MIN",
+      "sleeper_player_id": "7049",
+      "full_name": "Jauan Jennings",
+      "last_updated": "2026-07-29T20:11:32.774517Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1997-07-10",
+      "height": "75",
+      "weight": "212",
+      "college": "Tennessee",
+      "years_exp": 6,
+      "number": 14,
+      "depth_chart_order": 3,
+      "depth_chart_position": "SWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Blackman (TN)",
+      "news_updated": 1784902854795,
+      "ktc": {
+        "age": 29.0,
+        "pickRound": 7,
+        "pickNum": 3,
+        "isTrending": false,
+        "draftYear": 2020,
+        "byeWeek": 6,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 2465,
+          "rank": 230,
+          "positionalRank": 83,
+          "overallTier": 19,
+          "positionalTier": 14,
+          "tep": {
+            "value": 2465,
+            "rank": 230,
+            "positionalRank": 83,
+            "overallTier": 19,
+            "positionalTier": 14
+          },
+          "tepp": {
+            "value": 2465,
+            "rank": 236,
+            "positionalRank": 83,
+            "overallTier": 20,
+            "positionalTier": 14
+          },
+          "teppp": {
+            "value": 2465,
+            "rank": 240,
+            "positionalRank": 83,
+            "overallTier": 21,
+            "positionalTier": 14
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 10.02,
+        "total_points": 140.3,
+        "games_played": 14
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 94.1,
+        "started": 21.7
+      }
+    },
+    {
+      "id": 109,
+      "playerName": "Rachaad White",
+      "position": "RB",
+      "team": "WAS",
+      "sleeper_player_id": "8136",
+      "full_name": "Rachaad White",
+      "last_updated": "2026-07-29T20:11:32.780350Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1999-01-12",
+      "height": "72",
+      "weight": "214",
+      "college": "Arizona State",
+      "years_exp": 4,
+      "number": 1,
+      "depth_chart_order": 2,
+      "depth_chart_position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Center (MO)",
+      "news_updated": 1785090311473,
+      "ktc": {
+        "age": 27.5,
+        "pickRound": 3,
+        "pickNum": 27,
+        "isTrending": false,
+        "draftYear": 2022,
+        "byeWeek": 7,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 2790,
+          "rank": 178,
+          "positionalRank": 42,
+          "overallTier": 19,
+          "positionalTier": 12,
+          "tep": {
+            "value": 2790,
+            "rank": 178,
+            "positionalRank": 42,
+            "overallTier": 19,
+            "positionalTier": 12
+          },
+          "tepp": {
+            "value": 2790,
+            "rank": 189,
+            "positionalRank": 42,
+            "overallTier": 20,
+            "positionalTier": 12
+          },
+          "teppp": {
+            "value": 2790,
+            "rank": 196,
+            "positionalRank": 42,
+            "overallTier": 21,
+            "positionalTier": 12
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 7.37,
+        "total_points": 117.9,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 96.8,
+        "started": 15.2
+      }
+    },
+    {
+      "id": 110,
+      "playerName": "Malik Washington",
+      "position": "WR",
+      "team": "MIA",
+      "sleeper_player_id": "11610",
+      "full_name": "Malik Washington",
+      "last_updated": "2026-07-29T20:11:32.198937Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2001-01-04",
+      "height": "68",
+      "weight": "195",
+      "college": "Virginia",
+      "years_exp": 2,
+      "number": 6,
+      "depth_chart_order": 2,
+      "depth_chart_position": "SWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Parkview (GA)",
+      "news_updated": 1784902254724,
+      "ktc": {
+        "age": 25.6,
+        "pickRound": 6,
+        "pickNum": 8,
+        "isTrending": false,
+        "draftYear": 2024,
+        "byeWeek": 6,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 2560,
+          "rank": 215,
+          "positionalRank": 76,
+          "overallTier": 19,
+          "positionalTier": 14,
+          "tep": {
+            "value": 2560,
+            "rank": 215,
+            "positionalRank": 76,
+            "overallTier": 19,
+            "positionalTier": 14
+          },
+          "tepp": {
+            "value": 2560,
+            "rank": 224,
+            "positionalRank": 76,
+            "overallTier": 20,
+            "positionalTier": 14
+          },
+          "teppp": {
+            "value": 2560,
+            "rank": 229,
+            "positionalRank": 76,
+            "overallTier": 21,
+            "positionalTier": 14
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 4.84,
+        "total_points": 77.4,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 85.8,
+        "started": 6.8
+      }
+    },
+    {
+      "id": 114,
+      "playerName": "Sam Darnold",
+      "position": "QB",
+      "team": "SEA",
+      "sleeper_player_id": "4943",
+      "full_name": "Sam Darnold",
+      "last_updated": "2026-07-29T20:11:32.767144Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1997-06-05",
+      "height": "75",
+      "weight": "225",
+      "college": "USC",
+      "years_exp": 8,
+      "number": 14,
+      "depth_chart_order": 1,
+      "depth_chart_position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "San Clemente (CA)",
+      "news_updated": 1784393728159,
+      "ktc": {
+        "age": 29.2,
+        "pickRound": 1,
+        "pickNum": 3,
+        "isTrending": false,
+        "draftYear": 2018,
+        "byeWeek": 11,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 4422,
+          "rank": 87,
+          "positionalRank": 22,
+          "overallTier": 14,
+          "positionalTier": 6,
+          "tep": {
+            "value": 4422,
+            "rank": 87,
+            "positionalRank": 22,
+            "overallTier": 14,
+            "positionalTier": 6
+          },
+          "tepp": {
+            "value": 4422,
+            "rank": 87,
+            "positionalRank": 22,
+            "overallTier": 12,
+            "positionalTier": 6
+          },
+          "teppp": {
+            "value": 4422,
+            "rank": 91,
+            "positionalRank": 22,
+            "overallTier": 15,
+            "positionalTier": 6
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": {
+        "source": "nflverse",
+        "season": "2025",
+        "week": 22,
+        "report_status": null,
+        "report_primary_injury": null,
+        "report_secondary_injury": null,
+        "practice_status": "Full Participation in Practice",
+        "practice_primary_injury": "Oblique"
+      },
+      "stats_prev": {
+        "average_points": 14.16,
+        "total_points": 226.6,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 96.3,
+        "started": 40.1
+      }
+    },
+    {
+      "id": 121,
+      "playerName": "Jayden Reed",
+      "position": "WR",
+      "team": "GB",
+      "sleeper_player_id": "10222",
+      "full_name": "Jayden Reed",
+      "last_updated": "2026-07-29T20:11:32.769450Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2000-04-28",
+      "height": "71",
+      "weight": "187",
+      "college": "Michigan State",
+      "years_exp": 3,
+      "number": 11,
+      "depth_chart_order": 2,
+      "depth_chart_position": "SWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Naperville Central (IL)",
+      "news_updated": 1784469335301,
+      "ktc": {
+        "age": 26.2,
+        "pickRound": 2,
+        "pickNum": 19,
+        "isTrending": false,
+        "draftYear": 2023,
+        "byeWeek": 11,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 3362,
+          "rank": 134,
+          "positionalRank": 48,
+          "overallTier": 17,
+          "positionalTier": 9,
+          "tep": {
+            "value": 3362,
+            "rank": 134,
+            "positionalRank": 48,
+            "overallTier": 17,
+            "positionalTier": 9
+          },
+          "tepp": {
+            "value": 3362,
+            "rank": 141,
+            "positionalRank": 48,
+            "overallTier": 16,
+            "positionalTier": 9
+          },
+          "teppp": {
+            "value": 3362,
+            "rank": 143,
+            "positionalRank": 48,
+            "overallTier": 20,
+            "positionalTier": 9
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 2.44,
+        "total_points": 39.0,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 97.8,
+        "started": 29.3
+      }
+    },
+    {
+      "id": 125,
+      "playerName": "Chris Brooks",
+      "position": "RB",
+      "team": "GB",
+      "sleeper_player_id": "11370",
+      "full_name": "Chris Brooks",
+      "last_updated": "2026-07-29T20:11:32.239006Z",
+      "injury_status": "PUP",
+      "injury_body_part": "Undisclosed",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2000-01-11",
+      "height": "73",
+      "weight": "219",
+      "college": "BYU",
+      "years_exp": 3,
+      "number": 30,
+      "depth_chart_order": 2,
+      "depth_chart_position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "El Camino (CA)",
+      "news_updated": 1785201650793,
+      "ktc": {
+        "age": 26.5,
+        "pickRound": 0,
+        "pickNum": 0,
+        "isTrending": false,
+        "draftYear": 2023,
+        "byeWeek": 11,
+        "injury": {
+          "injuryName": "Out",
+          "injuryCode": 4,
+          "injuryArea": "Undisclosed",
+          "injuryReturn": "Aug 1, 2026"
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1488,
+          "rank": 360,
+          "positionalRank": 89,
+          "overallTier": 19,
+          "positionalTier": 20,
+          "tep": {
+            "value": 1488,
+            "rank": 360,
+            "positionalRank": 89,
+            "overallTier": 19,
+            "positionalTier": 20
+          },
+          "tepp": {
+            "value": 1488,
+            "rank": 365,
+            "positionalRank": 89,
+            "overallTier": 20,
+            "positionalTier": 20
+          },
+          "teppp": {
+            "value": 1488,
+            "rank": 368,
+            "positionalRank": 89,
+            "overallTier": 21,
+            "positionalTier": 20
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 1.26,
+        "total_points": 20.1,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 43.2,
+        "started": 0.7
+      }
+    },
+    {
+      "id": 129,
+      "playerName": "Cade Otton",
+      "position": "TE",
+      "team": "TB",
+      "sleeper_player_id": "8111",
+      "full_name": "Cade Otton",
+      "last_updated": "2026-07-29T20:11:32.782294Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1999-04-15",
+      "height": "77",
+      "weight": "247",
+      "college": "Washington",
+      "years_exp": 4,
+      "number": 88,
+      "depth_chart_order": 1,
+      "depth_chart_position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Tumwater (WA)",
+      "news_updated": 1784838014948,
+      "ktc": {
+        "age": 27.3,
+        "pickRound": 4,
+        "pickNum": 1,
+        "isTrending": false,
+        "draftYear": 2022,
+        "byeWeek": 10,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 2741,
+          "rank": 183,
+          "positionalRank": 29,
+          "overallTier": 19,
+          "positionalTier": 8,
+          "tep": {
+            "value": 2741,
+            "rank": 183,
+            "positionalRank": 29,
+            "overallTier": 19,
+            "positionalTier": 8
+          },
+          "tepp": {
+            "value": 3041,
+            "rank": 164,
+            "positionalRank": 29,
+            "overallTier": 19,
+            "positionalTier": 8
+          },
+          "teppp": {
+            "value": 3341,
+            "rank": 148,
+            "positionalRank": 29,
+            "overallTier": 20,
+            "positionalTier": 8
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 6.65,
+        "total_points": 99.8,
+        "games_played": 15
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 84.2,
+        "started": 11.4
+      }
+    },
+    {
+      "id": 136,
+      "playerName": "CJ Daniels",
+      "position": "WR",
+      "team": "LAR",
+      "sleeper_player_id": "13270",
+      "full_name": "CJ Daniels",
+      "last_updated": "2026-07-29T20:11:32.809625Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2002-01-04",
+      "height": "74",
+      "weight": "202",
+      "college": "Miami (FL)",
+      "years_exp": 0,
+      "number": 6,
+      "depth_chart_order": 5,
+      "depth_chart_position": "RWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Parkview (GA)",
+      "news_updated": 1781875212160,
+      "ktc": {
+        "age": 24.6,
+        "pickRound": 6,
+        "pickNum": 16,
+        "isTrending": false,
+        "draftYear": 2026,
+        "byeWeek": 11,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1069,
+          "rank": 425,
+          "positionalRank": 157,
+          "overallTier": 19,
+          "positionalTier": 19,
+          "tep": {
+            "value": 1069,
+            "rank": 425,
+            "positionalRank": 157,
+            "overallTier": 19,
+            "positionalTier": 19
+          },
+          "tepp": {
+            "value": 1069,
+            "rank": 428,
+            "positionalRank": 157,
+            "overallTier": 20,
+            "positionalTier": 19
+          },
+          "teppp": {
+            "value": 1069,
+            "rank": 459,
+            "positionalRank": 157,
+            "overallTier": 21,
+            "positionalTier": 19
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "research_latest": {
+        "week": 1,
+        "owned": 35.8,
+        "started": 0.3
+      }
+    },
+    {
+      "id": 138,
+      "playerName": "Kimani Vidal",
+      "position": "RB",
+      "team": "LAC",
+      "sleeper_player_id": "11647",
+      "full_name": "Kimani Vidal",
+      "last_updated": "2026-07-29T20:11:32.210986Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2001-08-28",
+      "height": "68",
+      "weight": "215",
+      "college": "Troy",
+      "years_exp": 2,
+      "number": 28,
+      "depth_chart_order": 3,
+      "depth_chart_position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Marietta (GA)",
+      "news_updated": 1784818811974,
+      "ktc": {
+        "age": 24.9,
+        "pickRound": 6,
+        "pickNum": 5,
+        "isTrending": false,
+        "draftYear": 2024,
+        "byeWeek": 7,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 2175,
+          "rank": 260,
+          "positionalRank": 65,
+          "overallTier": 19,
+          "positionalTier": 14,
+          "tep": {
+            "value": 2175,
+            "rank": 260,
+            "positionalRank": 65,
+            "overallTier": 19,
+            "positionalTier": 14
+          },
+          "tepp": {
+            "value": 2175,
+            "rank": 264,
+            "positionalRank": 65,
+            "overallTier": 20,
+            "positionalTier": 14
+          },
+          "teppp": {
+            "value": 2175,
+            "rank": 268,
+            "positionalRank": 65,
+            "overallTier": 21,
+            "positionalTier": 14
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 7.23,
+        "total_points": 108.4,
+        "games_played": 15
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 81.5,
+        "started": 3.3
+      }
+    },
+    {
+      "id": 140,
+      "playerName": "Jack Endries",
+      "position": "TE",
+      "team": "CIN",
+      "sleeper_player_id": "13282",
+      "full_name": "Jack Endries",
+      "last_updated": "2026-07-29T20:11:32.806550Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2004-03-26",
+      "height": "77",
+      "weight": "245",
+      "college": "Texas",
+      "years_exp": 0,
+      "number": 84,
+      "depth_chart_order": 4,
+      "depth_chart_position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Monte Vista (CA)",
+      "news_updated": 1781876112160,
+      "ktc": {
+        "age": -1.0,
+        "pickRound": 7,
+        "pickNum": 5,
+        "isTrending": false,
+        "draftYear": 2026,
+        "byeWeek": 6,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1058,
+          "rank": 427,
+          "positionalRank": 69,
+          "overallTier": 19,
+          "positionalTier": 15,
+          "tep": {
+            "value": 1058,
+            "rank": 427,
+            "positionalRank": 69,
+            "overallTier": 19,
+            "positionalTier": 15
+          },
+          "tepp": {
+            "value": 1242,
+            "rank": 400,
+            "positionalRank": 69,
+            "overallTier": 20,
+            "positionalTier": 15
+          },
+          "teppp": {
+            "value": 1427,
+            "rank": 376,
+            "positionalRank": 69,
+            "overallTier": 21,
+            "positionalTier": 15
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "research_latest": {
+        "week": 1,
+        "owned": 36.4,
+        "started": 0.7
+      }
+    },
+    {
+      "id": 143,
+      "playerName": "Khalil Herbert",
+      "position": "RB",
+      "team": "",
+      "sleeper_player_id": "7608",
+      "full_name": "Khalil Herbert",
+      "last_updated": "2026-07-29T20:11:32.273569Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1998-04-21",
+      "height": "69",
+      "weight": "212",
+      "college": "Virginia Tech",
+      "years_exp": 5,
+      "number": 31,
+      "depth_chart_order": null,
+      "depth_chart_position": "",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "American Heritage (FL)",
+      "news_updated": 1777680639159,
+      "ktc": {
+        "age": 28.3,
+        "pickRound": 6,
+        "pickNum": 33,
+        "isTrending": false,
+        "draftYear": 2021,
+        "byeWeek": 13,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 499,
+          "rank": 541,
+          "positionalRank": 131,
+          "overallTier": 19,
+          "positionalTier": 23,
+          "tep": {
+            "value": 499,
+            "rank": 541,
+            "positionalRank": 131,
+            "overallTier": 19,
+            "positionalTier": 23
+          },
+          "tepp": {
+            "value": 499,
+            "rank": 545,
+            "positionalRank": 131,
+            "overallTier": 20,
+            "positionalTier": 23
+          },
+          "teppp": {
+            "value": 499,
+            "rank": 545,
+            "positionalRank": 131,
+            "overallTier": 21,
+            "positionalTier": 23
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 0.12,
+        "total_points": 1.0,
+        "games_played": 8
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 3.1,
+        "started": 0.1
+      }
+    },
+    {
+      "id": 150,
+      "playerName": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "team": "SEA",
+      "sleeper_player_id": "9488",
+      "full_name": "Jaxon Smith-Njigba",
+      "last_updated": "2026-07-29T20:11:32.736702Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2002-02-14",
+      "height": "72",
+      "weight": "197",
+      "college": "Ohio State",
+      "years_exp": 3,
+      "number": 11,
+      "depth_chart_order": 1,
+      "depth_chart_position": "LWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Rockwall (TX)",
+      "news_updated": 1785249657668,
+      "ktc": {
+        "age": 24.4,
+        "pickRound": 1,
+        "pickNum": 20,
+        "isTrending": false,
+        "draftYear": 2023,
+        "byeWeek": 11,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 9290,
+          "rank": 5,
+          "positionalRank": 2,
+          "overallTier": 2,
+          "positionalTier": 1,
+          "tep": {
+            "value": 9290,
+            "rank": 5,
+            "positionalRank": 2,
+            "overallTier": 2,
+            "positionalTier": 1
+          },
+          "tepp": {
+            "value": 9290,
+            "rank": 6,
+            "positionalRank": 2,
+            "overallTier": 2,
+            "positionalTier": 1
+          },
+          "teppp": {
+            "value": 9290,
+            "rank": 7,
+            "positionalRank": 2,
+            "overallTier": 3,
+            "positionalTier": 1
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 18.06,
+        "total_points": 289.0,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 99.7,
+        "started": 99.2
+      }
+    },
+    {
+      "id": 151,
+      "playerName": "Isaiah Davis",
+      "position": "RB",
+      "team": "NYJ",
+      "sleeper_player_id": "11571",
+      "full_name": "Isaiah Davis",
+      "last_updated": "2026-07-29T20:11:32.223894Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2002-02-21",
+      "height": "73",
+      "weight": "220",
+      "college": "South Dakota State",
+      "years_exp": 2,
+      "number": 32,
+      "depth_chart_order": 3,
+      "depth_chart_position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Joplin (MO)",
+      "news_updated": 1784756705084,
+      "ktc": {
+        "age": 24.4,
+        "pickRound": 5,
+        "pickNum": 38,
+        "isTrending": false,
+        "draftYear": 2024,
+        "byeWeek": 13,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1859,
+          "rank": 302,
+          "positionalRank": 77,
+          "overallTier": 19,
+          "positionalTier": 17,
+          "tep": {
+            "value": 1859,
+            "rank": 302,
+            "positionalRank": 77,
+            "overallTier": 19,
+            "positionalTier": 17
+          },
+          "tepp": {
+            "value": 1859,
+            "rank": 308,
+            "positionalRank": 77,
+            "overallTier": 20,
+            "positionalTier": 17
+          },
+          "teppp": {
+            "value": 1859,
+            "rank": 313,
+            "positionalRank": 77,
+            "overallTier": 21,
+            "positionalTier": 17
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 3.79,
+        "total_points": 60.7,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 58.6,
+        "started": 1.4
+      }
+    },
+    {
+      "id": 152,
+      "playerName": "Jaylen Waddle",
+      "position": "WR",
+      "team": "DEN",
+      "sleeper_player_id": "7526",
+      "full_name": "Jaylen Waddle",
+      "last_updated": "2026-07-29T20:11:32.754373Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1998-11-25",
+      "height": "70",
+      "weight": "185",
+      "college": "Alabama",
+      "years_exp": 5,
+      "number": 17,
+      "depth_chart_order": 2,
+      "depth_chart_position": "RWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Episcopal (TX)",
+      "news_updated": 1784148350451,
+      "ktc": {
+        "age": 27.7,
+        "pickRound": 1,
+        "pickNum": 6,
+        "isTrending": false,
+        "draftYear": 2021,
+        "byeWeek": 10,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 4854,
+          "rank": 72,
+          "positionalRank": 27,
+          "overallTier": 13,
+          "positionalTier": 6,
+          "tep": {
+            "value": 4854,
+            "rank": 72,
+            "positionalRank": 27,
+            "overallTier": 13,
+            "positionalTier": 6
+          },
+          "tepp": {
+            "value": 4854,
+            "rank": 73,
+            "positionalRank": 27,
+            "overallTier": 11,
+            "positionalTier": 6
+          },
+          "teppp": {
+            "value": 4854,
+            "rank": 73,
+            "positionalRank": 27,
+            "overallTier": 14,
+            "positionalTier": 6
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 10.13,
+        "total_points": 162.12,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 99.5,
+        "started": 92.8
+      }
+    },
+    {
+      "id": 160,
+      "playerName": "Brenen Thompson",
+      "position": "WR",
+      "team": "LAC",
+      "sleeper_player_id": "13380",
+      "full_name": "Brenen Thompson",
+      "last_updated": "2026-07-29T20:11:32.234339Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2003-07-25",
+      "height": "69",
+      "weight": "170",
+      "college": "Mississippi State",
+      "years_exp": 0,
+      "number": 89,
+      "depth_chart_order": 4,
+      "depth_chart_position": "RWR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Spearman (TX)",
+      "news_updated": 1784770506032,
+      "ktc": {
+        "age": 23.0,
+        "pickRound": 4,
+        "pickNum": 5,
+        "isTrending": false,
+        "draftYear": 2026,
+        "byeWeek": 7,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 1664,
+          "rank": 327,
+          "positionalRank": 115,
+          "overallTier": 19,
+          "positionalTier": 19,
+          "tep": {
+            "value": 1664,
+            "rank": 327,
+            "positionalRank": 115,
+            "overallTier": 19,
+            "positionalTier": 19
+          },
+          "tepp": {
+            "value": 1664,
+            "rank": 334,
+            "positionalRank": 115,
+            "overallTier": 20,
+            "positionalTier": 19
+          },
+          "teppp": {
+            "value": 1664,
+            "rank": 339,
+            "positionalRank": 115,
+            "overallTier": 21,
+            "positionalTier": 19
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "research_latest": {
+        "week": 1,
+        "owned": 66.0,
+        "started": 0.4
+      }
+    },
+    {
+      "id": 164,
+      "playerName": "Justin Joly",
+      "position": "TE",
+      "team": "DEN",
+      "sleeper_player_id": "13400",
+      "full_name": "Justin Joly",
+      "last_updated": "2026-07-29T20:11:32.231945Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2004-07-09",
+      "height": "75",
+      "weight": "241",
+      "college": "North Carolina State",
+      "years_exp": 0,
+      "number": 80,
+      "depth_chart_order": 4,
+      "depth_chart_position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Iona Prep (NY)",
+      "news_updated": 1777335620117,
+      "ktc": {
+        "age": -1.0,
+        "pickRound": 5,
+        "pickNum": 12,
+        "isTrending": false,
+        "draftYear": 2026,
+        "byeWeek": 10,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 2238,
+          "rank": 253,
+          "positionalRank": 44,
+          "overallTier": 19,
+          "positionalTier": 10,
+          "tep": {
+            "value": 2238,
+            "rank": 253,
+            "positionalRank": 44,
+            "overallTier": 19,
+            "positionalTier": 10
+          },
+          "tepp": {
+            "value": 2503,
+            "rank": 230,
+            "positionalRank": 44,
+            "overallTier": 20,
+            "positionalTier": 10
+          },
+          "teppp": {
+            "value": 2768,
+            "rank": 198,
+            "positionalRank": 44,
+            "overallTier": 21,
+            "positionalTier": 10
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "research_latest": {
+        "week": 1,
+        "owned": 67.4,
+        "started": 1.0
+      }
+    },
+    {
+      "id": 169,
+      "playerName": "Daniel Jones",
+      "position": "QB",
+      "team": "IND",
+      "sleeper_player_id": "5870",
+      "full_name": "Daniel Jones",
+      "last_updated": "2026-07-29T20:11:32.771441Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1997-05-27",
+      "height": "77",
+      "weight": "230",
+      "college": "Duke",
+      "years_exp": 7,
+      "number": 17,
+      "depth_chart_order": 1,
+      "depth_chart_position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Charlotte Latin (NC)",
+      "news_updated": 1785352811191,
+      "ktc": {
+        "age": 29.2,
+        "pickRound": 1,
+        "pickNum": 6,
+        "isTrending": false,
+        "draftYear": 2019,
+        "byeWeek": 13,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 3931,
+          "rank": 99,
+          "positionalRank": 25,
+          "overallTier": 15,
+          "positionalTier": 7,
+          "tep": {
+            "value": 3931,
+            "rank": 99,
+            "positionalRank": 25,
+            "overallTier": 15,
+            "positionalTier": 7
+          },
+          "tepp": {
+            "value": 3931,
+            "rank": 105,
+            "positionalRank": 25,
+            "overallTier": 15,
+            "positionalTier": 7
+          },
+          "teppp": {
+            "value": 3931,
+            "rank": 105,
+            "positionalRank": 25,
+            "overallTier": 19,
+            "positionalTier": 7
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 14.15,
+        "total_points": 226.44,
+        "games_played": 16
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 94.2,
+        "started": 13.6
+      }
+    },
+    {
+      "id": 173,
+      "playerName": "Eli Raridon",
+      "position": "TE",
+      "team": "NE",
+      "sleeper_player_id": "13421",
+      "full_name": "Eli Raridon",
+      "last_updated": "2026-07-29T20:11:32.221325Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "2004-02-12",
+      "height": "78",
+      "weight": "245",
+      "college": "Notre Dame",
+      "years_exp": 0,
+      "number": 82,
+      "depth_chart_order": 2,
+      "depth_chart_position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Valley (IA)",
+      "news_updated": 1785258358304,
+      "ktc": {
+        "age": 22.4,
+        "pickRound": 3,
+        "pickNum": 31,
+        "isTrending": false,
+        "draftYear": 2026,
+        "byeWeek": 11,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 2550,
+          "rank": 216,
+          "positionalRank": 35,
+          "overallTier": 19,
+          "positionalTier": 9,
+          "tep": {
+            "value": 2550,
+            "rank": 216,
+            "positionalRank": 35,
+            "overallTier": 19,
+            "positionalTier": 9
+          },
+          "tepp": {
+            "value": 2836,
+            "rank": 183,
+            "positionalRank": 35,
+            "overallTier": 20,
+            "positionalTier": 9
+          },
+          "teppp": {
+            "value": 3122,
+            "rank": 164,
+            "positionalRank": 35,
+            "overallTier": 21,
+            "positionalTier": 9
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "research_latest": {
+        "week": 1,
+        "owned": 73.4,
+        "started": 0.9
+      }
+    },
+    {
+      "id": 179,
+      "playerName": "T.J. Hockenson",
+      "position": "TE",
+      "team": "MIN",
+      "sleeper_player_id": "5844",
+      "full_name": "T.J. Hockenson",
+      "last_updated": "2026-07-29T20:11:32.778745Z",
+      "injury_status": "",
+      "injury_body_part": "",
+      "injury_notes": null,
+      "injury_start_date": null,
+      "practice_participation": "",
+      "practice_description": "",
+      "status": "Active",
+      "birth_date": "1997-07-03",
+      "height": "77",
+      "weight": "248",
+      "college": "Iowa",
+      "years_exp": 7,
+      "number": 87,
+      "depth_chart_order": 1,
+      "depth_chart_position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "rookie_year": null,
+      "birth_city": "",
+      "birth_state": "",
+      "high_school": "Chariton (IA)",
+      "news_updated": 1784839814228,
+      "ktc": {
+        "age": 29.1,
+        "pickRound": 1,
+        "pickNum": 8,
+        "isTrending": false,
+        "draftYear": 2019,
+        "byeWeek": 6,
+        "injury": {
+          "injuryCode": 1
+        },
+        "is_redraft": false,
+        "oneQBValues": null,
+        "superflexValues": {
+          "value": 3096,
+          "rank": 150,
+          "positionalRank": 21,
+          "overallTier": 18,
+          "positionalTier": 6,
+          "tep": {
+            "value": 3096,
+            "rank": 150,
+            "positionalRank": 21,
+            "overallTier": 18,
+            "positionalTier": 6
+          },
+          "tepp": {
+            "value": 3421,
+            "rank": 129,
+            "positionalRank": 21,
+            "overallTier": 16,
+            "positionalTier": 6
+          },
+          "teppp": {
+            "value": 3746,
+            "rank": 115,
+            "positionalRank": 21,
+            "overallTier": 19,
+            "positionalTier": 6
+          }
+        }
+      },
+      "values": {
+        "consensus": null,
+        "sources": {},
+        "projection": {}
+      },
+      "news": [],
+      "injury_report": null,
+      "stats_prev": {
+        "average_points": 7.52,
+        "total_points": 112.8,
+        "games_played": 15
+      },
+      "research_latest": {
+        "week": 1,
+        "owned": 95.1,
+        "started": 27.6
+      }
+    }
+  ],
+  "data_sources": [
+    {
+      "key": "ktc",
+      "display_name": "KeepTradeCut",
+      "url": "https://keeptradecut.com/",
+      "kind": "trade_value",
+      "license_note": "Dynasty/redraft trade values, operated by Jarkley LLC.",
+      "last_synced_at": null
+    },
+    {
+      "key": "sleeper",
+      "display_name": "Sleeper",
+      "url": "https://sleeper.com/",
+      "kind": "platform",
+      "license_note": "League, roster, player, stats, projections and research data via the public Sleeper API.",
+      "last_synced_at": null
+    },
+    {
+      "key": "fantasycalc",
+      "display_name": "FantasyCalc",
+      "url": "https://fantasycalc.com/",
+      "kind": "trade_value",
+      "license_note": "Trade values derived from real league trades.",
+      "last_synced_at": null
+    },
+    {
+      "key": "nflverse",
+      "display_name": "nflverse",
+      "url": "https://github.com/nflverse",
+      "kind": "injuries",
+      "license_note": "Official NFL injury reports. Data by nflverse, licensed CC-BY-4.0.",
+      "last_synced_at": null
+    },
+    {
+      "key": "tank01",
+      "display_name": "Tank01",
+      "url": "https://tank01.com/",
+      "kind": "news_projection",
+      "license_note": "Player news and fantasy projections via the Tank01 NFL API (RapidAPI).",
+      "last_synced_at": null
+    }
+  ],
+  "researchMeta": {
+    "season": "2026",
+    "week": 1,
+    "league_type": 2,
+    "last_updated": "2026-07-29T20:11:41.688190Z"
+  }
 }
