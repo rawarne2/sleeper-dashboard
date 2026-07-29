@@ -1,4 +1,19 @@
 // ============================================================================
+// Generated API contract (sleeper-backend openapi.json -> src/api/schema.d.ts).
+// Run `npm run sync:api && npm run generate:api` after backend schema changes.
+// ============================================================================
+import type { components } from './api/schema';
+
+export type ApiSchemas = components['schemas'];
+export type PlayersAllResponse = ApiSchemas['PlayersAllResponse'];
+export type KtcRefreshAccepted = ApiSchemas['KtcRefreshAccepted'];
+export type KtcRefreshJobStatus = ApiSchemas['KtcRefreshJobStatus'];
+export type KtcRefreshJobSummary = ApiSchemas['KtcRefreshJobSummary'];
+/** Raw wire shape of GET /api/dashboard/league/:id (hand-written DashboardLeagueBundle
+ *  below stays the app-facing type; `players` is normalized before use). */
+export type DashboardLeagueApiResponse = ApiSchemas['DashboardLeagueResponse'];
+
+// ============================================================================
 // API Response Types
 // ============================================================================
 export interface ApiResponse<T = unknown> {
