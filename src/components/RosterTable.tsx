@@ -133,7 +133,11 @@ export const RosterTable = memo(
     return (
       <div className={PLAYER_ROSTER_SCROLL}>
         <table className='min-w-full border-collapse'>
-          <PlayerStatHeader variant='standings' showRedraft={showRedraft} />
+          <PlayerStatHeader
+            variant='standings'
+            showRedraft={showRedraft}
+            projectedWeek={researchWeek}
+          />
           <tbody>
             <SectionDivider label='Starters' count={starters.length} colSpan={colSpan} />
             {renderSection(starters, 'default')}
