@@ -180,16 +180,20 @@ export interface paths {
          * Run nightly sync pipeline
          * @description Full ingest pipeline for scheduled jobs (Vercel Cron uses GET + CRON_SECRET).
          *
-         *     Schedule: see vercel.json (UTC). Repo default 30 15 * * * ~= 11:30 AM Eastern when DST.
+         *     Schedule: GitHub Actions (``.github/workflows/nightly-sync.yml``) drives it as one
+         *     request per step so each stays under Vercel's function limit; the vercel.json
+         *     cron (30 15 * * * UTC) runs every step in one GET as a backup.
          *
-         *     Pipeline: KTC all formats -> leagues -> research per season.
-         *     Scraping is scoped to the current season by default (prior seasons are
-         *     immutable); pass explicit league_ids/seasons to back-fill older data.
-         *     NFL player ingest is NOT included; use POST /api/sleeper/refresh separately (rare).
+         *     Steps, in order: ktc -> leagues -> research -> weekly_stats -> nfl_stats ->
+         *     injuries -> news -> valuations -> prewarm. Scraping is scoped to the current
+         *     season by default (prior seasons are immutable); pass explicit
+         *     league_ids/seasons to back-fill older data. NFL player ingest is NOT included;
+         *     use POST /api/sleeper/refresh separately (rare).
          *
          *     Optional JSON body (POST only):
-         *       { "league_ids": ["..."], "seasons": ["2025"], "research_week": 1,
+         *       { "steps": ["ktc"], "league_ids": ["..."], "seasons": ["2025"], "research_week": 1,
          *         "skip_ktc": false, "skip_leagues": false, "skip_research": false, "skip_prewarm": false }
+         *     Omitting ``steps`` runs every step; the legacy ``skip_*`` flags still apply.
          */
         get: operations["nightly_sync_get"];
         put?: never;
@@ -197,16 +201,20 @@ export interface paths {
          * Run nightly sync pipeline
          * @description Full ingest pipeline for scheduled jobs (Vercel Cron uses GET + CRON_SECRET).
          *
-         *     Schedule: see vercel.json (UTC). Repo default 30 15 * * * ~= 11:30 AM Eastern when DST.
+         *     Schedule: GitHub Actions (``.github/workflows/nightly-sync.yml``) drives it as one
+         *     request per step so each stays under Vercel's function limit; the vercel.json
+         *     cron (30 15 * * * UTC) runs every step in one GET as a backup.
          *
-         *     Pipeline: KTC all formats -> leagues -> research per season.
-         *     Scraping is scoped to the current season by default (prior seasons are
-         *     immutable); pass explicit league_ids/seasons to back-fill older data.
-         *     NFL player ingest is NOT included; use POST /api/sleeper/refresh separately (rare).
+         *     Steps, in order: ktc -> leagues -> research -> weekly_stats -> nfl_stats ->
+         *     injuries -> news -> valuations -> prewarm. Scraping is scoped to the current
+         *     season by default (prior seasons are immutable); pass explicit
+         *     league_ids/seasons to back-fill older data. NFL player ingest is NOT included;
+         *     use POST /api/sleeper/refresh separately (rare).
          *
          *     Optional JSON body (POST only):
-         *       { "league_ids": ["..."], "seasons": ["2025"], "research_week": 1,
+         *       { "steps": ["ktc"], "league_ids": ["..."], "seasons": ["2025"], "research_week": 1,
          *         "skip_ktc": false, "skip_leagues": false, "skip_research": false, "skip_prewarm": false }
+         *     Omitting ``steps`` runs every step; the legacy ``skip_*`` flags still apply.
          */
         post: operations["nightly_sync_post"];
         delete?: never;
@@ -915,6 +923,8 @@ export interface components {
              * @default false
              */
             skip_research: boolean;
+            /** Steps */
+            steps?: ("ktc" | "leagues" | "research" | "weekly_stats" | "nfl_stats" | "injuries" | "news" | "valuations" | "prewarm")[] | null;
         };
         /** OwnershipEntry */
         OwnershipEntry: {
