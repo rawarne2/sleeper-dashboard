@@ -193,6 +193,7 @@ export interface paths {
          *     Optional JSON body (POST only):
          *       { "steps": ["ktc"], "league_ids": ["..."], "seasons": ["2025"], "research_week": 1,
          *         "skip_ktc": false, "skip_leagues": false, "skip_research": false, "skip_prewarm": false }
+         *     Set ``backfill_stats`` to scan weeks 1–18 for the selected seasons.
          *     Omitting ``steps`` runs every step; the legacy ``skip_*`` flags still apply.
          */
         get: operations["nightly_sync_get"];
@@ -214,6 +215,7 @@ export interface paths {
          *     Optional JSON body (POST only):
          *       { "steps": ["ktc"], "league_ids": ["..."], "seasons": ["2025"], "research_week": 1,
          *         "skip_ktc": false, "skip_leagues": false, "skip_research": false, "skip_prewarm": false }
+         *     Set ``backfill_stats`` to scan weeks 1–18 for the selected seasons.
          *     Omitting ``steps`` runs every step; the legacy ``skip_*`` flags still apply.
          */
         post: operations["nightly_sync_post"];
@@ -897,6 +899,11 @@ export interface components {
         };
         /** NightlySyncBody */
         NightlySyncBody: {
+            /**
+             * Backfill Stats
+             * @default false
+             */
+            backfill_stats: boolean;
             /** League Ids */
             league_ids?: string[] | null;
             /** Research Week */
